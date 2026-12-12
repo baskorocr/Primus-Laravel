@@ -1,0 +1,13 @@
+[package]
+name = "primus"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Breeze-style authentication scaffolding for Laravel for Rust applications"
+license = "MIT"
+repository = "https://github.com/baskorocr/Primus-Laravel"
+publish = false
+
+[[bin]]
+name = "primus"
+path = "src/main.rs"

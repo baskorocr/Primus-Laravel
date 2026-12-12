@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+@source '../js';
+
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-sans:
+        'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-serif: 'Instrument Serif', ui-serif, Georgia, serif;
+
+    --color-background: #f8fafc;
+    --color-foreground: #0f172a;
+    --color-card: #ffffff;
+    --color-muted: #f1f5f9;
+    --color-muted-foreground: #64748b;
+    --color-border: #e2e8f0;
+    --color-input: #cbd5e1;
+    --color-primary: #2563eb;
+    --color-primary-hover: #1d4ed8;
+    --color-primary-foreground: #ffffff;
+    --color-primary-soft: #eff6ff;
+    --color-link: #2563eb;
+    --color-success: #15803d;
+    --color-success-soft: #f0fdf4;
+    --color-warning: #b45309;
+    --color-warning-soft: #fffbeb;
+    --color-destructive: #dc2626;
+}
+
+.dark {
+    --color-background: #0b1120;
+    --color-foreground: #e2e8f0;
+    --color-card: #111827;
+    --color-muted: #1e293b;
+    --color-muted-foreground: #94a3b8;
+    --color-border: #1f2937;
+    --color-input: #334155;
+    --color-primary-soft: #172554;
+    --color-link: #60a5fa;
+    --color-success: #4ade80;
+    --color-success-soft: #052e16;
+    --color-warning: #fbbf24;
+    --color-warning-soft: #451a03;
+    --color-destructive: #f87171;
+}
+
+body {
+    background-color: var(--color-background);
+}
